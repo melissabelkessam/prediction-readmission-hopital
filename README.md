@@ -7,7 +7,8 @@ Je suis tombée sur un chiffre qui m'a marquée : 1 patient diabétique sur 11
 revient à l'hôpital moins d'un mois après sa sortie. Pour le patient c'est dur,
 pour l'hôpital ça coûte cher. Je me suis demandé si on pouvait les repérer avant.
 
-facteurs_readmission.png
+<img width="2000" height="2500" alt="facteurs_readmission" src="https://github.com/user-attachments/assets/8508451d-3ad9-41d2-9f06-5db5dd623395" />
+
 ## Ce que j'ai fait
 
 J'ai récupéré les données de 100 000 séjours dans 130 hôpitaux américains,
